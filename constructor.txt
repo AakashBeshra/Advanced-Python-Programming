@@ -1,0 +1,2 @@
+Constructor is a method
+It makes possible to create oject with some dimensions or values or measurements

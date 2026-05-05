@@ -1,0 +1,10 @@
+1. var (4)
+2. class : container (method & obj)
+3. obj: member of class
+
+1. Local var ( has scope only in particular method)
+2. instance (global) - (every object holds unique values)
+3. class var (global) - every object holds same value
+4. Global variable
+
+Inside or outside the class, methods and variables should be used by or invoked by object name or class name.class

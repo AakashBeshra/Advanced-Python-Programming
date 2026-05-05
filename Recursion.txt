@@ -1,0 +1,11 @@
+Recursion:
+Function calling itself is called recursion.
+Base condition is required to stop the recursion otherwise it will go into infinite loop and cause stack overflow.
+The arguements should be different in each recursive call to reach the base condition.
+
+Backtracking:
+The situation present after the base condition is called backtracking.
+
+Nested Recursion:
+More than one recursive call is called nested recursion.
+It is top down approach.
